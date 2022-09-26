@@ -13,7 +13,6 @@
 <p><b>But du projet</b>: Déterminer si les données disponibles dans le domaine public sont fiables pour 
 réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br/>
 <br/>
-<br/>
 
 
 ## Approche proposée
@@ -86,8 +85,6 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 <p>
   <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-resultats3.png" />
 </p>
-
-
 <br/>
 
 
