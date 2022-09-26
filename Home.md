@@ -33,30 +33,30 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 <ul>
    <li>Pour l’entraînement du réseau à convolution</li>
    <p>
-      <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-base-donnees-training.png" />
+      <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-base-donnees-training.png" />
    </p>
    <li>Pour l’apprentissage par transfert</li>
    <p>
-      <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-base-donnees-transfert.png" />
+      <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-base-donnees-transfert.png" />
    </p>
 </ul>
 <br/>
 
 <p>Environnements</p><br/>
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-environnement.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-environnement.png" />
 </p>
 <br/>
 
 <p>Exploration du jeu de données</p><br/>
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-donnees.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-donnees.png" />
 </p>
 <br/>
 
 <p>Prétraitement</p><br/>
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-pretraitement.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-pretraitement.png" />
 </p>
 <br/>
 
@@ -74,32 +74,17 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 </ul>
 <br/>
 
-<p>Prétraitement</p><br/>
-<ul>
-   <li>Uniformisation</li>
-   <li>Normalisation de l'image</li>
-   <li>Réduction de données</li></li>
-   <li>Transformations</li>
-</ul>
-<br/>
-
-<p>
-  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe0.png" />
-</p>
-<br/>
-<br/>
-
 
 ## Résultats
 
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-resultats1.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-resultats1.png" />
 </p>
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-resultats2.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-resultats2.png" />
 </p>
 <p>
-  <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-resultats3.png" />
+  <img src="https://github.com/isabelleysseric/traffic-sign-detector/images/traffic-resultats3.png" />
 </p>
 
 
