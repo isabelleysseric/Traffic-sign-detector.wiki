@@ -28,7 +28,7 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 
 ## Méthodologie
 
-<p><b>Base de données</b></p><br/>
+<p><b>Base de données</b></p>
 <ul>
    <li>Pour l’entraînement du réseau à convolution</li><br/>
    <p>
@@ -59,7 +59,7 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 </p>
 <br/>
 
-<p><b>Entrainement préliminaire</b></p><br/>
+<p><b>Entrainement préliminaire</b></p>
 <ul>
    <li>Classifieur CNN pour la reconnaissance d'objets</li>
    <li>Paramètres</li>
