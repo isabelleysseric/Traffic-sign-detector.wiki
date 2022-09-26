@@ -28,7 +28,7 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 
 ## Méthodologie
 
-<p>Base de données</p><br/>
+<p><b>Base de données</b></p><br/>
 <ul>
    <li>Pour l’entraînement du réseau à convolution</li><br/>
    <p>
@@ -41,25 +41,25 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 </ul>
 <br/>
 
-<p>Environnements</p><br/>
+<p><b>Environnements</b></p><br/>
 <p>
   <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-environnement.png" />
 </p>
 <br/>
 
-<p>Exploration du jeu de données</p><br/>
+<p><b>Exploration du jeu de données</b></p><br/>
 <p>
   <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-donnees.png" />
 </p>
 <br/>
 
-<p>Prétraitement</p><br/>
+<p><b>Prétraitement</b></p><br/>
 <p>
   <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-pretraitement.png" />
 </p>
 <br/>
 
-<p>Entrainement préliminaire</p><br/>
+<p><b>Entrainement préliminaire</b></p><br/>
 <ul>
    <li>Classifieur CNN pour la reconnaissance d'objets</li>
    <li>Paramètres</li>
