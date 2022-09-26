@@ -30,11 +30,11 @@ réaliser un modèle de reconnaissance des panneaux routiers québécois?</p><br
 
 <p>Base de données</p><br/>
 <ul>
-   <li>Pour l’entraînement du réseau à convolution</li>
+   <li>Pour l’entraînement du réseau à convolution</li><br/>
    <p>
       <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-base-donnees-training.png" />
    </p>
-   <li>Pour l’apprentissage par transfert</li>
+   <li>Pour l’apprentissage par transfert</li><br/>
    <p>
       <img src="https://github.com/isabelleysseric/traffic-sign-detector/blob/master/images/traffic-base-donnees-transfert.png" />
    </p>
