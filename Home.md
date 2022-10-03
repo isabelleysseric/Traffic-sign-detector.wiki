@@ -2,8 +2,8 @@
 <br/>
 
 
-[Traffic-sign-recognition](https://github.com/Traffic-sign-recognition) (GitHub)
-&nbsp; • &nbsp;[Traffic-sign-recognition](https://github.com/isabelleysseric/Traffic-sign-recognition/wiki) (Wiki)
+[Traffic-sign-recognition](https://github.com/Traffic-sign-detector) (GitHub)
+&nbsp; • &nbsp;[Traffic-sign-recognition](https://github.com/isabelleysseric/Traffic-sign-detector/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
 &nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
@@ -44,7 +44,7 @@
 <p align="justify">Au vu de la méthode considérée et du nombres de classes à prendre en compte, il est primordial d’avoir assez de données pour entraîner le modèle efficacement. Les panneaux de signalisation étant uniformisés à l’échelle internationale par la Convention de Vienne sur la signalisation routière[8], il est possible de se baser sur plusieurs jeux de données venant de différentes pays pour le projet. Un recensement de bases de données dans le domaine fut réalisé. Le Tableau 1 liste les jeux de donn´ees qui furent identifiés lors de ce recensement.
 </p>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-recognition/blob/main/images/traffic_tableau.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_tableau.png?raw=true" />
   Tableau 1 – Liste des jeux de données disponibles pour le classement de panneaux de signalisation routière
 </p>
 <br/>
@@ -59,7 +59,7 @@
 <br/>
 <br/>
 
-[![Reconnaissance de Panneaux de Signalisation](https://github.com/isabelleysseric/Traffic-sign-recognition/blob/main/images/traffic_page_intro_play.png)](https://www.youtube.com/watch?v=7cT3BF6YfMQ)
+[![Reconnaissance de Panneaux de Signalisation](https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_page_intro_play.png)](https://www.youtube.com/watch?v=7cT3BF6YfMQ)
 <br/>
 <br/>
 
