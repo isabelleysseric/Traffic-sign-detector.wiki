@@ -1,4 +1,4 @@
-[Traffic-sign-detector](https://github.com/Traffic-sign-detector) (GitHub)
+[Traffic-sign-detector](https://github.com/isabelleysseric/Traffic-sign-detector) (GitHub)
 &nbsp; • &nbsp;[Traffic-sign-detector](https://github.com/isabelleysseric/Traffic-sign-detector/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
 &nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
@@ -27,7 +27,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_methodologie_entrainement1.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_methodologie_entrainement1.png?raw=true" />
   Figure: Graphique Fonction de perte vs Époques
 </p>
 
@@ -36,7 +36,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_methodologie_entrainement2.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_methodologie_entrainement2.png?raw=true" />
   Figure: Graphique Justesse vs Époques
 </p>
 
@@ -55,7 +55,7 @@
 <p align="justify">Donc à titre de rappel, on a séparé le jeu de données en 3 sous-ensembles avec 75 % des instances pour l'entraînement, 15% pour les validations et 10% pour le test. Donc compte tenu de la taille faramineuse du jeux de données on aura assez d'instances pour relever les indicateurs de performance intéressant sur l'ensemble de test. On veut relever trois indicateurs par classe: la précision, le rappel et la F-Mesure. La précision est une mesure d'efficacité, elle permet de déterminer si toutes les données étiquetées d'une classe viennent effectivement de cette même classe. On a le rappel qui est une mesure de précision dans les données, il permet de constater si toutes les données appartenant à une même classe sont bien étiquetées par le modèle. Il se peut que la précision et le rappel ne soient pas en accord, précision maximale pour un rappel minimale et vice versa. Donc on a une mesure qui s'appelle F-mesure qui est une combinaison des deux indicateurs et qui va nous permettre d'optimiser la précision sans négliger de rappel par exemple. Tous ces indicateurs vont être comparés avec le support c'est-à-dire sur le nombre de données appartenants réellement à chaque classe dans le sous-ensemble de tests.</p>
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-entrainement-resultats1.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-entrainement-resultats1.png?raw=true" />
   Figure: Graphique sur la précision en entraînement
 </p>
 <br/>
@@ -64,7 +64,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-entrainement-resultats2.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-entrainement-resultats2.png?raw=true" />
   Figure: Graphique sur le rappel en entraînement
 </p>
 <br/>
@@ -74,7 +74,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-entrainement-resultats3.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-entrainement-resultats3.png?raw=true" />
   Figure: Graphique sur la F-Mesure en entraînement
 </p>
 <br/>
@@ -95,7 +95,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-resultats-transfert.png" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-resultats-transfert.png" />
   Figure: Graphique du résultat de la perte du transfert d'apprentissage.
 </p>
 <br/>
@@ -105,7 +105,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-resultats-transfert2.png" /?raw=true>
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-resultats-transfert2.png" /?raw=true>
   Figure: Graphique du résultat de la justesse du transfert d'apprentissage.
 </p>
 <br/>
@@ -117,7 +117,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-resultats-transfert3.png" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-resultats-transfert3.png" />
   Figure: Graphique des performances en précision du transfert d'apprentissage.
 </p>
 <br/>
@@ -127,7 +127,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-resultats-transfert4.png" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-resultats-transfert4.png" />
   Figure: Graphique des performances en rappel du transfert d'apprentissage.
 </p>
 <br/>
@@ -137,7 +137,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic-resultats-transfert5.png" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic-resultats-transfert5.png" />
   Figure: Graphique des performances en F-Mesure du transfert d'apprentissage.
 </p>
 <br/>
