@@ -9,8 +9,8 @@
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
 
 <p>
-<a href="https://github.com/isabelleysseric/Traffic-sign-detector" target="_blank" rel="noopener noreferrer">traffic-sign-detector</a> (GitHub)
-&nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Traffic-sign-detector/wiki" target="_blank" rel="noopener noreferrer">traffic-sign-detector</a> (Wiki)
+<a href="https://github.com/isabelleysseric/Traffic-sign-detector" target="_blank" rel="noopener noreferrer">traffic-sign-detector</a> (GitHub)</p>
+<p>&nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Traffic-sign-detector/wiki" target="_blank" rel="noopener noreferrer">traffic-sign-detector</a> (Wiki)
 &nbsp; • &nbsp;<a href="https://isabelleysseric.com" target="_blank" rel="noopener noreferrer">isabelleysseric.com</a>(Portfolio)
 &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/" target="_blank" rel="noopener noreferrer">isabelle-eysseric</a> (Linkedin)
 &nbsp; • &nbsp;<a href="https://hub.docker.com/u/isabelleysseric" target="_blank" rel="noopener noreferrer">isabelleysseric</a> (Docker)
