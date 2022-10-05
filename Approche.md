@@ -1,4 +1,4 @@
-[Traffic-sign-detector](https://github.comTraffic-sign-detector) (GitHub)
+[Traffic-sign-detector](https://github.com/isabelleysseric/Traffic-sign-detector) (GitHub)
 &nbsp; • &nbsp;[Traffic-sign-detector](https://github.com/isabelleysseric/Traffic-sign-detector/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
 &nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
@@ -14,16 +14,16 @@
 <p align="justify">La première étape consiste à la collecte de données avec le choix d'une base de données dans le domaine public. On a besoin d'une grosse base de données de panneaux de signalisation internationaux et une petite base de données de panneaux de signalisation du Québec.</p>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_donnees_gtsrb_classes.png?raw=true" />
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_donnees_gtsrb_images.png?raw=true" /><br/>
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_classes.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_images.png?raw=true" /><br/>
   Figure 1: Base de données allemande<br/>
 </p>
 <br/>
 <br/>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_donnees_quebec_classes.png?raw=true" />
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/main/images/traffic_donnees_quebec_images.png?raw=true" /><br/>
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_classes.png?raw=true" />
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png?raw=true" /><br/>
   Figure 2: Base de données québécoise<br/>
 </p>
 <br/>
