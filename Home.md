@@ -9,7 +9,7 @@
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
 
 <p>
-<a href="https://github.com/Traffic-sign-detector" target="_blank">traffic-sign-detector</a> (GitHub)
+<a href="https://github.com/isabelleysseric/Traffic-sign-detector" target="_blank">traffic-sign-detector</a> (GitHub)
 &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Traffic-sign-detector/wiki" target="_blank">traffic-sign-detector</a> (Wiki)
 &nbsp; • &nbsp;<a href="https://isabelleysseric.com" target="_blank">isabelleysseric.com</a>(Portfolio)
 &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/" target="_blank">isabelle-eysseric</a> (Linkedin)
