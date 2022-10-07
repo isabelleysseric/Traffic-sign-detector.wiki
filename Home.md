@@ -80,44 +80,44 @@
 <p align="justify">[5] P. Viola et M. Jones, "<i>Rapid object detection using a boosted cascade of simple features</i>", dans les Actes de la conférence IEEE Computer Society Conference sur la vision par ordinateur et la reconnaissance de formes de 2001. CVPR 2001, t. 1, 2001, p. I-I.</p>
 
 
-<p align="justify">[6] S. Chilamkurthy. (2017). "<i>Transfer Learning for Computer Vision Tutorial</i>", disponible à l'[adresse](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) (visité le 19/10/2020).</p>
+<p align="justify">[6] S. Chilamkurthy. (2017). "<i>Transfer Learning for Computer Vision Tutorial</i>", disponible à l'<a href="https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[7] E. Stevens, L. Antiga et T. Viehmann, "<i>Deep Learning with PyTorch</i>". Manning Publications, 2020.</p>
 
-<p align="justify">[8] Organisation des Nations Unies. (1968). "<i>Convention de Vienne sur la signalisation routière</i>", disponible à cette [adresse](https://treaties.un.org/doc/Treaties/1978/06/19780606\%2000-35\%20AM/CTC-xi-b20-searchable.pdf) (visité le 19/10/2020).</p>
+<p align="justify">[8] Organisation des Nations Unies. (1968). "<i>Convention de Vienne sur la signalisation routière</i>", disponible à cette <a href="https://treaties.un.org/doc/Treaties/1978/06/19780606\%2000-35\%20AM/CTC-xi-b20-searchable.pdf">adresse</a> (visité le 19/10/2020).</p>
 
-<p align="justify">[9] Ruhr-Universität Bochum — Institut für Neuroinformatik (INI). (2019). "<i>German Traffic Sign Detection Benchmark</i>", disponible à l'[adresse](http://benchmark.ini.rub.de/?section=gtsdb&subsection=dataset) (visité le 19/10/2020).</p>
+<p align="justify">[9] Ruhr-Universität Bochum — Institut für Neuroinformatik (INI). (2019). "<i>German Traffic Sign Detection Benchmark</i>", disponible à l'<a href="http://benchmark.ini.rub.de/?section=gtsdb&subsection=dataset">adresse</a> (visité le 19/10/2020).</p>
 
-<p align="justify">[10] ——, (2019). "<i>German Traffic Sign Recognition Benchmark</i>", disponible à l'[adresse](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset)  (visité le 19/10/2020).</p>
+<p align="justify">[10] ——, (2019). "<i>German Traffic Sign Recognition Benchmark</i>", disponible à l'<a href="http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset">adresse</a>  (visité le 19/10/2020).</p>
 
 <p align="justify">[11] S. Houben, J. Stallkamp, J. Salmen, M. Schlipsing et C. Igel, "<i>Detection of traffic signs in realworld images: The German traffic sign detection benchmark</i>", dans la Conférence conjointe internationale 2013 sur les réseaux de neurones (IJCNN), IEEE, août 2013.</p>
 
-<p align="justify">[12] R. Timofte. (2014). "<i>BelgiumTS Dataset</i>", disponible à l'[adresse](https://btsd.ethz.ch/shareddata/) (visité le 19/10/2020).</p>
+<p align="justify">[12] R. Timofte. (2014). "<i>BelgiumTS Dataset</i>", disponible à l'<a href="https://btsd.ethz.ch/shareddata/">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[13] M. Mathias, R. Timofte, R. Benenson et L. Van Gool, "<i>Traffic sign recognition — How far are we from the solution?</i>" dans la Conférence conjointe internationale de 2013 sur les réseaux de neurones (IJCNN), 2013, p. 1-8.</p>
 
 <p align="justify">[14] R. Timofte, K. Zimmermann et L. V. Gool, "<i>Multi-view traffic sign detection, recognition, and 3D localisation</i>", Machine Vision and Applications, t. 25, no 3, p. 633-647, décembre 2011.</p>
 
-<p align="justify">[15] Laboratory for Intelligent and Safe Automobiles - CVRR - UCSD. (2012). "<i>LISA Traffic Sign Dataset</i>", disponible à l'[adresse](http://cvrr.ucsd.edu/LISA/lisa-traffic-sign-dataset.html) (visité le 19/10/2020).</p>
+<p align="justify">[15] Laboratory for Intelligent and Safe Automobiles - CVRR - UCSD. (2012). "<i>LISA Traffic Sign Dataset</i>", disponible à l'<a href="http://cvrr.ucsd.edu/LISA/lisa-traffic-sign-dataset.html">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[16] A. Mogelmose, M. M. Trivedi et T. B. Moeslund, "<i>Vision-Based Traffic Sign Detection and Analysis for Intelligent Driver Assistance Systems: Perspectives and Survey</i>", IEEE Transactions on Intelligent Transportation Systems, t. 13, no 4, p. 1484-1497, 2012.</p>
 
-<p align="justify">[17] Google Open Source. (2020). "<i>Open Images Dataset V6</i>", disponible à l'[adresse](https://g.co/dataset/open-images) (visité le 19/10/2020).</p>
+<p align="justify">[17] Google Open Source. (2020). "<i>Open Images Dataset V6</i>", disponible à l'<a href="https://g.co/dataset/open-images">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[18] A. Kuznetsova, H. Rom, N. Alldrin, J. Uijlings, I. Krasin, J. Pont-Tuset, S. Kamali, S. Popov, M. Malloci, A. Kolesnikov, T. Duerig et V. Ferrari, "<i>The Open Images Dataset V4: Unified image classification, object detection, and visual relationship detection at scale</i>", IJCV, 2020.</p>
 
-<p align="justify">[19] L. Huang. (2014). "<i>Chinese Traffic Sign Database</i>", disponible à l'[adresse](http://www.nlpr.ia.ac.cn/pal/trafficdata/index.html) (visité le 19/10/2020).</p>
+<p align="justify">[19] L. Huang. (2014). "<i>Chinese Traffic Sign Database</i>", disponible à l'<a href="http://www.nlpr.ia.ac.cn/pal/trafficdata/index.html">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[20] J. Liu, L. Huang et B. Niu, "<i>Road sign text detection from natural scenes</i>", dans la conférence internationale de 2014 sur les sciences de l'information, l'électronique et le génie électrique, t. 3, 2014, p. 1547-1551.</p>
 
 <p align="justify">[21] Y. Zhang, Z. Wang, Y. Qi, J. Liu et J. Yang, "<i>CTSD: A Dataset for Traffic Sign Recognition in Complex Real-World Images</i>", dans IEEE Communications visuelles et traitement d'images (VCIP), 2018, p. 1-4.</p>
 
-<p align="justify">[22] GéoInformations - Espace interministériel de l’information géographique. (2013). "<i>Panneaux routiers au format SVG et PNG par Bertrand BOUTEILLES</i>", disponible à l'[adresse](http://www.geoinformations.developpement-durable.gouv.fr/panneaux-routiers-au-format-svg-et-png-par-a2688.html) (visité le 19/10/2020).</p>
+<p align="justify">[22] GéoInformations - Espace interministériel de l’information géographique. (2013). "<i>Panneaux routiers au format SVG et PNG par Bertrand BOUTEILLES</i>", disponible à l'<a href="http://www.geoinformations.developpement-durable.gouv.fr/panneaux-routiers-au-format-svg-et-png-par-a2688.html">adresse</a> (visité le 19/10/2020).</p>
 
-<p align="justify">[23] Ville de Montréal. (2019). "<i>Signalisation routière (excluant le stationnement)</i>", disponible à cette [adresse](http://donnees.ville.montreal.qc.ca/dataset/panneaux-de-signalisation) (visité le 19/10/2020).</p>
+<p align="justify">[23] Ville de Montréal. (2019). "<i>Signalisation routière (excluant le stationnement)</i>", disponible à cette <a href="http://donnees.ville.montreal.qc.ca/dataset/panneaux-de-signalisation">adresse</a> (visité le 19/10/2020).</p>
 
 <p align="justify">[24] Ministère des Transports du Québec. (2013). "<i>Répertoire des dispositifs de signalisation routière du
-Québec</i>", disponible à cette [adresse](http://www.rsr.transports.gouv.qc.ca/Dispositifs/Accueil.aspx) (visité le 19/10/2020).</p>
+Québec</i>", disponible à cette <a href="http://www.rsr.transports.gouv.qc.ca/Dispositifs/Accueil.aspx">adresse</a> (visité le 19/10/2020).</p>
 
-<p align="justify">[25] Mapillary. (2020). "<i>Mapillary Vistas Dataset</i>", disponible à l’[adresse](https://www.mapillary.com/dataset/vistas) (visité le 19/10/2020).</p>
+<p align="justify">[25] Mapillary. (2020). "<i>Mapillary Vistas Dataset</i>", disponible à l’<a href="https://www.mapillary.com/dataset/vistas">adresse</a> (visité le 19/10/2020).</p>
 
