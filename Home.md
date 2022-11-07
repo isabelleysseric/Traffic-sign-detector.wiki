@@ -13,6 +13,15 @@
 <br/>
 
 
+## Equipe
+- [Isabelle Eysseric](https://github.com/isabelleysseric)
+- [Damien LaRocque](https://github.com/IamPhytan)
+- [Benoit Verret](https://github.com/KerberosMorphy)
+- [Jade Clouâtre](https://github.com/Jadoclou)
+<br/>
+<br/>
+
+
 ## Introduction
 
 <p align="justify">Dans le cadre du cours d'introduction à l'apprentissage automatique, notre projet porte sur  la reconnaissance de panneaux de signalisation routière. Notre équipe est constituée de Jade Clouâtre, Isabelle Eysseric, Damien LaRocque et Benoît Verret.</p>
