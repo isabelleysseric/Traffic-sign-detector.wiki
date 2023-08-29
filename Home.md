@@ -1,6 +1,8 @@
-# Algorithme de reconnaissance de panneaux de signalisation routière québécois
+# Reconnaissance de panneaux de signalisation québécois
 <br/>
 
+# *Réseau neuronal convolutif avec transfert d'apprentissage*
+<br/>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Traffic-sign-detector">Traffic-sign-detector</a> (GitHub)
