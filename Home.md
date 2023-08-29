@@ -1,7 +1,4 @@
-# Reconnaissance de panneaux de signalisation québécois
-<br/>
-
-# *Réseau neuronal convolutif avec transfert d'apprentissage*
+# Reconnaissance de panneaux de signalisation québécois  *Réseau neuronal convolutif avec transfert d'apprentissage*
 <br/>
 
 <p align='center'>
