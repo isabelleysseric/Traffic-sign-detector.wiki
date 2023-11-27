@@ -2,8 +2,6 @@
 <p align="center">
   <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png" />
 </p>  
-<br/>
-<br/>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Traffic-sign-detector">Traffic-sign-detector</a> (GitHub)
