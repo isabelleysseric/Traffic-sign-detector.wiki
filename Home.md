@@ -11,7 +11,6 @@
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelleysseric/">isabelleysseric</a> (LinkedIn) <br/><br/><br/>
 </p>
 <br/>
-<br/>
 
 ## Equipe
 - [Isabelle Eysseric](https://github.com/isabelleysseric)
