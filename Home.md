@@ -1,6 +1,6 @@
-<p align="center">
-  <h1>Reconnaissance de panneaux de signalisation québécois<br>
-  <i>Réseau neuronal convolutif avec transfert d'apprentissagee</i></h1>
+<h1 align="center">
+  Recognition of Quebec traffic signs<br>
+  <i>Convolutional neural network with transfer learning</i></h1>
   <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png" />
 </p>   
 
@@ -51,59 +51,59 @@
   </a><br/>
   
 </h2>
-<br/>
+<br>
 
-## Equipe
+## Team
 - [Isabelle Eysseric](https://github.com/isabelleysseric)
 - [Damien LaRocque](https://github.com/IamPhytan)
 - [Benoit Verret](https://github.com/KerberosMorphy)
 - [Jade Clouâtre](https://github.com/Jadoclou)
-<br/>
-<br/>
+<br>
+<br>
 
 
 ## Introduction
 
-<p align="justify">Dans le cadre du cours d'introduction à l'apprentissage automatique, notre projet porte sur  la reconnaissance de panneaux de signalisation routière. Notre équipe est constituée de Jade Clouâtre, Isabelle Eysseric, Damien LaRocque et Benoît Verret.</p>
-<br/>
+<p align="justify">As ​​part of the introductory course to machine learning, our project focuses on recognizing road signs. Our team is made up of Jade Clouâtre, Isabelle Eysseric, Damien LaRocque and Benoît Verret.</p>
+<br>
 
 
-## Problematique
+## Problem
 
-<p align="justify">Tant que les routes seront empruntées par des véhicules conduits par des humains, la majorité des informations disponibles sur l’état de la route ou sur les directions à suivre pour se rendre à destination sont données par des panneaux de signalisation routière placés près de la chaussée. Dans un avenir proche où la conduite autonome tendra à se démocratiser, il faudra donc que les voitures autonomes puissent distinguer les panneaux de signalisation pour obéir au code de la route.</p>
+<p align="justify">As ​​long as roads are used by vehicles driven by humans, most of the information available on the state of the road or on the directions to follow to reach your destination is given by road signs placed near the roadway. In the near future, when autonomous driving will tend to become more widespread, autonomous cars will therefore need to be able to distinguish between road signs in order to obey the highway code.</p>
 
-<p align="justify">Jusqu’à présent, la plupart des études faites sur le sujet au Canada ont été réalisées en Ontario[1]-[4]. Vu que les panneaux routiers et les réseaux routiers sont de compétence provinciale, ces études ne sont pas adaptées au contexte québécois, surtout que le Québec est la seule province canadienne à avoir des panneaux unilingues en fran¸cais. Le but de ce projet est donc de déterminer si les données disponibles dans le domaine public sont assez fiables pour réaliser un modèle de reconnaissance des panneaux routiers québécois, ou s’il faudra établir une base de données de panneaux routiers québecois pour le développement ultérieur de modèles adaptés au Québec.</p>
-<br/>
-
-
-## Methodologie
-
-<p align="justify">Vu que la reconnaissance de panneaux routiers se base sur des images prises avec des caméras, il faudra adopter une méthode qui a fait ses preuves dans le domaine de la vision par ordinateur. Deux méthodes peuvent être envisagées à cet effet: l’apprentissage profond et la méthode de Viola-Jones[5]. Bien que la méthode de Viola-Jones soit la moins excessive, elle répond à des problèmes de localisation d’objets sur une image plutôt qu’à des problèmes de reconnaissance. Ce faisant, elle se révèle inutile, car les données qu’elle requiert doivent contenir des coordonn´ees de localisation des panneaux sur les images, ce qui peut être superflu pour notre projet.</p>
-
-<p align="justify">C’est pourquoi nous envisageons d’opter pour l’apprentissage profond, d’autant plus que nous disposons d’une masse importante de données disponibles de par le monde et que nous devrons trier les données selon plusieurs classes. La librairie sera utilisée pour implémenter l’algorithme.</p>
-
-<p align="justify">L’entraînement se fera avec des images venant de différents jeux de données, en priorisant les images de panneaux dans un environnement routier. En effet, nous voulons éviter d’avoir un modèle qui ne soit pas capable de déceler un panneau dans un environnement chargé, comme ce serait le cas si on procédait à un entraînement avec des images sur un fond blanc.</p>
-
-<p align="justify">De même, à des fins de simplification et de rapidité de l’entraînement, nous allons utiliser une approche d’apprentissage par transfert[6]. Cette approche consistera d’abord à entraîner un réseau de neurones convolutif avec les jeux de données les plus importants même si ceux-ci ne contiennent pas de données québécoises[7].</p>
-
-<p align="justify">Avec de grosses bases de données similaires à notre cible, celles des différents pays, nous ferons l’apprentissage en profondeur des différentes couches de notre réseau de neurones en initialisant les poids aléatoirement. Ensuite nous ré-entraînerons la dernière couche de notre modèle avec notre petit jeu de données du Canada. Enfin, nous utiliserons la rétro-propagation pour raffiner les poids des autres couches en initialisant les poids, cette fois-ci, avec ceux obtenus en entraînement sur la grosse basse de données.</p>
-<br/>
+<p align="justify">Until now, most of the studies on the subject in Canada have been conducted in Ontario[1]-[4]. Given that road signs and road networks are under provincial jurisdiction, these studies are not adapted to the Quebec context, especially since Quebec is the only Canadian province to have unilingual signs in French. The goal of this project is therefore to determine whether the data available in the public domain are reliable enough to produce a model for recognizing Quebec road signs, or whether it will be necessary to establish a database of Quebec road signs for the subsequent development of models adapted to Quebec.</p>
+<br>
 
 
-## Jeux de donnees
+## Methodology
 
-<p align="justify">Au vu de la méthode considérée et du nombres de classes à prendre en compte, il est primordial d’avoir assez de données pour entraîner le modèle efficacement. Les panneaux de signalisation étant uniformisés à l’échelle internationale par la Convention de Vienne sur la signalisation routière[8], il est possible de se baser sur plusieurs jeux de données venant de différentes pays pour le projet. Un recensement de bases de données dans le domaine fut réalisé. Le Tableau 1 liste les jeux de donn´ees qui furent identifiés lors de ce recensement.
+<p align="justify">Given that road sign recognition is based on images taken with cameras, it will be necessary to adopt a method that has proven itself in the field of computer vision. Two methods can be considered for this purpose: deep learning and the Viola-Jones method[5]. Although the Viola-Jones method is the least excessive, it addresses problems of localizing objects on an image rather than recognition problems. In doing so, it proves to be useless, because the data it requires must contain location coordinates of the signs on the images, which may be superfluous for our project.</p>
+
+<p align="justify">This is why we are considering opting for deep learning, especially since we have a large mass of data available worldwide and we will have to sort the data according to several classes. The library will be used to implement the algorithm.</p>
+
+<p align="justify">The training will be done with images from different datasets, prioritizing images of signs in a road environment. Indeed, we want to avoid having a model that is not able to detect a sign in a busy environment, as would be the case if we were training with images on a white background.</p>
+
+<p align="justify">Similarly, for the purposes of simplification and speed of training, we will use a transfer learning approach[6]. This approach will first consist of training a convolutional neural network with the largest datasets even if they do not contain Quebec data[7].</p>
+
+<p align="justify">With large databases similar to our target, those of the different countries, we will do deep learning of the different layers of our neural network by initializing the weights randomly. Then we will re-train the last layer of our model with our small dataset from Canada. Finally, we will use backpropagation to refine the weights of the other layers by initializing the weights, this time, with those obtained in training on the large dataset.</p>
+<br>
+
+
+## Datasets
+
+<p align="justify">Given the method considered and the number of classes to be taken into account, it is essential to have enough data to train the model efficiently. Since road signs are standardized internationally by the Vienna Convention on Road Signs and Signals[8], it is possible to rely on several datasets from different countries for the project. A census of databases in the field was carried out. Table 1 lists the datasets that were identified during this census.
 </p>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_tableau.png?raw=true" />
-  Tableau 1 – Liste des jeux de données disponibles pour le classement de panneaux de signalisation routière
+<img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_tableau.png?raw=true" />
+Table 1 – List of datasets available for classifying road signs
 </p>
-<br/>
+<br>
 
 
 ## Conclusion
 
-<p align="justify">Et pour finir, ce projet avait pour but de déterminer si les données disponibles dans le domaine public sont assez fiables pour réaliser un modèle pouvant reconnaître les panneaux routiers du Québec.</p>
+<p align="justify">And finally, this project aimed to determine whether the data available in the public domain are reliable enough to create a model that can recognize Quebec road signs.</p>
 
 <p align="justify">Les modèles qui furent développés et les analyses qui furent menées à cette fin ont montré que les performances d'apprentissage par transfert sur un modèle pré-entraîné ne sont pas satisfaisantes notamment compte tenu du peu de données québécoises facilement disponibles. Il convient donc de décrire un jeu de données à partir des images prises sur le terrain afin d'entraîner un nouveau modèle. De même, avant d'implémenter un modèle de ce type dans un véhicule autonome, il conviendrait d'ajouter des classes correspondantes aux panneaux qui furent ignorés pour ce projet.</p>
 <br/>
