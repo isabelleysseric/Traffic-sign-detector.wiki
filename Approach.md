@@ -48,35 +48,32 @@
 <br/>
 
 
-## Étapes
 
-### Données
+1 603 / 5 000
+## Steps
 
-<p align="justify">La première étape consiste à la collecte de données avec le choix d'une base de données dans le domaine public. On a besoin d'une grosse base de données de panneaux de signalisation internationaux et une petite base de données de panneaux de signalisation du Québec.</p>
+### Data
+
+<p align="justify">The first step is to collect data with the choice of a database in the public domain. We need a large database of international traffic signs and a small database of Quebec traffic signs.</p>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_classes.png?raw=true" /><br/>
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_images.png?raw=true" /><br/>
-  Figure 1: Base de données allemandes<br/>
+<img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_classes.png?raw=true" /><br/>
+<img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_gtsrb_images.png?raw=true" /><br/>
+Figure 1: German database<br/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_classes.png?raw=true" />
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png?raw=true" /><br/>
-  Figure 2: Base de données québécoise<br/>
+<img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_classes.png?raw=true" />
+<img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png?raw=true" /><br/>
+Figure 2: Quebec database<br/>
 </p>
 <br/>
 
+### Model
 
-### Modèle
-
-<p align="justify">Pour le choix des deux modèles on s'est arrêtés sur un réseau à convolution pour traiter les images puis terminer avec l'apprentissage par transferts.</p>
+<p align="justify">For the choice of the two models we stopped on a convolutional network to process the images and then finish with transfer learning.</p>
 <br/>
 
-
-### Entrainement
-<p align="justify">On va donc faire un entraînement préalable du réseau à convolution avec la grosse base de données de panneaux internationaux puis terminer l'entraînement avec l'apprentissage par transfert avec la petite base de données de panneaux québécois. Pour évaluer le système de classification, on a le taux classification puis la matrice de confusion.</p>
-<br/> 
-
-
-
+### Training
+<p align="justify">We will therefore do a preliminary training of the convolutional network with the large database of international signs and then finish the training with transfer learning with the small database of Quebec signs. To evaluate the classification system, we have the classification rate then the confusion matrix.</p>
+<br/>
