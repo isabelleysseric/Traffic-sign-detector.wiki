@@ -105,12 +105,12 @@ Table 1 – List of datasets available for classifying road signs
 
 <p align="justify">And finally, this project aimed to determine whether the data available in the public domain are reliable enough to create a model that can recognize Quebec road signs.</p>
 
-<p align="justify">Les modèles qui furent développés et les analyses qui furent menées à cette fin ont montré que les performances d'apprentissage par transfert sur un modèle pré-entraîné ne sont pas satisfaisantes notamment compte tenu du peu de données québécoises facilement disponibles. Il convient donc de décrire un jeu de données à partir des images prises sur le terrain afin d'entraîner un nouveau modèle. De même, avant d'implémenter un modèle de ce type dans un véhicule autonome, il conviendrait d'ajouter des classes correspondantes aux panneaux qui furent ignorés pour ce projet.</p>
+<p align="justify">The models that were developed and the analyses that were conducted for this purpose showed that the transfer learning performance on a pre-trained model is not satisfactory, particularly given the limited Quebec data that is readily available. It is therefore appropriate to describe a data set based on images taken in the field in order to train a new model. Similarly, before implementing a model of this type in an autonomous vehicle, it would be appropriate to add corresponding classes to the panels that were ignored for this project.</p>
 <br/>
 <br/>
 <br/>
 
-[![Reconnaissance de Panneaux de Signalisation](https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_page_intro_play.png)](https://www.youtube.com/watch?v=7cT3BF6YfMQ)
+[![Traffic Sign Recognition](https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_page_intro_play.png)](https://www.youtube.com/watch?v=7cT3BF6YfMQ)
 <br/>
 <br/>
 
