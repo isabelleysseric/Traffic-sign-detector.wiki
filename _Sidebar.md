@@ -11,6 +11,5 @@
 **Dossiers**
 
 * [Appoach](https://github.com/isabelleysseric/Traffic-sign-detector/wiki/Approach)
-* [Methodology](https://github.com/isabelleysseric/Traffic-sign-detector/wiki/Methodology)
 * [Experimentation](https://github.com/isabelleysseric/Traffic-sign-detector/wiki/Experimentation)
 
